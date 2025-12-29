@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(135deg,#0f0f0f,#1a1a1a);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-container {
+  background: #111;
+  padding: 35px;
+  width: 320px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,.6);
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  opacity: .8;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.google { background: #fff; color: #000; }
+.facebook { background: #1877f2; color: #fff; }
+.github { background: #333; color: #fff; }
+.phone { background: #00c853; color: #fff; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.divider {
+  margin: 15px 0;
+  font-size: 12px;
+  opacity: .5;
+}
